@@ -3,34 +3,29 @@ import { experiences } from "@/data";
 
 export default function ExperienceSection() {
   return (
-    <Section id="experience" index="01" title="Experience">
-      <ol className="space-y-12">
+    <Section id="experience" title="Experience">
+      <ol className="space-y-14">
         {experiences.map((job) => (
           <li key={job.company}>
-            <h3 className="text-xl font-semibold">{job.company}</h3>
-            <ol className="mt-4 space-y-6 border-l border-line pl-6">
+            <h3 className="text-2xl font-bold tracking-tight">{job.company}</h3>
+            <ol className="mt-5 space-y-8">
               {job.roles.map((role) => (
-                <li key={role.title} className="relative">
-                  <span className="absolute -left-[29px] top-2 h-2 w-2 rounded-full bg-accent" aria-hidden />
-                  <div className="flex flex-col justify-between gap-1 sm:flex-row sm:items-baseline">
-                    <p className="font-medium">{role.title}</p>
-                    <p className="font-mono text-xs text-muted">{role.date}</p>
+                <li key={role.title} className="grid gap-2 sm:grid-cols-[150px_1fr] sm:gap-6">
+                  <p className="text-sm font-semibold text-muted sm:pt-1">{role.date}</p>
+                  <div>
+                    <p className="text-lg font-semibold">{role.title}</p>
+                    <ul className="mt-3 max-w-2xl space-y-2.5 leading-relaxed text-muted">
+                      {role.highlights.map((highlight) => (
+                        <li key={highlight} className="relative pl-5 before:absolute before:left-0 before:top-[0.7em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-accent">
+                          {highlight}
+                        </li>
+                      ))}
+                    </ul>
                   </div>
-                  <ul className="mt-2 max-w-2xl space-y-1.5 leading-relaxed text-muted">
-                    {role.highlights.map((highlight) => (
-                      <li key={highlight} className="relative pl-4 before:absolute before:left-0 before:text-line before:content-['–']">
-                        {highlight}
-                      </li>
-                    ))}
-                  </ul>
                 </li>
               ))}
             </ol>
-            <ul className="mt-4 flex flex-wrap gap-x-3 gap-y-1 pl-6 font-mono text-xs text-muted">
-              {job.skills.map((skill) => (
-                <li key={skill}>{skill}</li>
-              ))}
-            </ul>
+            <p className="mt-5 text-sm text-muted sm:pl-[174px]">{job.skills.join(" · ")}</p>
           </li>
         ))}
       </ol>

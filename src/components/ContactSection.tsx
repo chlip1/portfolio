@@ -2,20 +2,17 @@ const EMAIL = "lukasz@chlipala.dev";
 
 export default function ContactSection() {
   return (
-    <section id="contact" className="reveal border-t border-line py-20 sm:py-32">
-      <p className="section-label"><span className="text-accent">05</span> / Contact</p>
-      <h2 className="mt-4 max-w-3xl font-display text-[clamp(2.5rem,7vw,5rem)] leading-[0.95]">
-        Have a role or a project in mind? <span className="italic text-accent">Write to me.</span>
-      </h2>
-      <a
-        href={`mailto:${EMAIL}`}
-        className="group mt-10 inline-flex items-center gap-3 font-mono text-lg underline decoration-line underline-offset-8 transition-colors hover:text-accent hover:decoration-accent sm:text-2xl"
-      >
+    <section id="contact" className="border-t-2 border-ink py-16 sm:py-24">
+      <h2 className="max-w-3xl text-[clamp(2.4rem,6vw,4.4rem)] font-extrabold leading-[0.95] tracking-[-0.04em]">Have a role or a project in mind?</h2>
+      <a href={`mailto:${EMAIL}`} className="mt-8 inline-block text-2xl font-bold link-underline sm:text-3xl">
         {EMAIL}
-        <span className="inline-block no-underline transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" aria-hidden>
-          ↗
-        </span>
       </a>
+      <p className="mt-10 max-w-xl text-muted">
+        On the side I build websites for local businesses in Poland:{" "}
+        <a href="https://chlipala.dev" className="font-semibold text-ink link-underline">
+          chlipala.dev
+        </a>
+      </p>
     </section>
   );
 }

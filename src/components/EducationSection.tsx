@@ -3,15 +3,15 @@ import { educationList } from "@/data";
 
 export default function EducationSection() {
   return (
-    <Section id="education" index="04" title="Education">
+    <Section id="education" title="Education">
       <ul className="space-y-5">
         {educationList.map((item) => (
-          <li key={item.degree} className="flex flex-col justify-between gap-1 sm:flex-row sm:items-baseline">
+          <li key={item.degree} className="grid gap-1 sm:grid-cols-[150px_1fr] sm:gap-6">
+            <p className="text-sm font-semibold text-muted sm:pt-0.5">{item.dates}</p>
             <div>
-              <p className="font-medium">{item.degree}</p>
+              <p className="font-semibold">{item.degree}</p>
               <p className="text-muted">{item.school}</p>
             </div>
-            <p className="font-mono text-xs text-muted">{item.dates}</p>
           </li>
         ))}
       </ul>

@@ -7,7 +7,7 @@ import ContactSection from "@/components/ContactSection";
 
 export default function Home() {
   return (
-    <main className="mx-auto max-w-5xl px-5 sm:px-8">
+    <main className="mx-auto max-w-6xl px-5 sm:px-8">
       <HeroSection />
       <ExperienceSection />
       <ProjectsSection />
