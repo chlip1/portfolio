@@ -6,11 +6,12 @@ interface SectionProps {
   children: React.ReactNode;
 }
 
+// Title above the content on every screen; a side column clipped long titles like "Experience".
 export default function Section({ id, title, children }: SectionProps) {
   return (
-    <section id={id} className="grid gap-6 py-14 sm:py-20 md:grid-cols-[220px_1fr] md:gap-12">
-      <h2 className="text-[2.4rem] font-extrabold leading-none tracking-[-0.04em] sm:text-5xl md:sticky md:top-24 md:self-start">{title}</h2>
-      <div className="min-w-0">{children}</div>
+    <section id={id} className="py-14 sm:py-20">
+      <h2 className="text-[2.4rem] font-extrabold leading-none tracking-[-0.04em] sm:text-6xl">{title}</h2>
+      <div className="mt-8 min-w-0 sm:mt-10">{children}</div>
     </section>
   );
 }
