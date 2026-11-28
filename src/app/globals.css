@@ -2,32 +2,34 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Cool paper, navy ink and one "device online" green: the colours of the work (routers, status LEDs, dashboards). */
+/* Warm paper, dark-brown ink and one terracotta accent. */
 :root {
-  --paper: 240 242 245;
-  --card: 250 251 252;
-  --ink: 12 24 48;
-  --muted: 86 98 120;
-  --line: 210 216 226;
-  --accent: 14 148 102;
+  --paper: 246 241 231;
+  --card: 251 248 242;
+  --ink: 28 24 20;
+  --muted: 105 96 85;
+  --line: 222 213 198;
+  --accent: 184 70 28;
+  --on-accent: 251 246 238;
   color-scheme: light;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: 11 17 30;
-    --card: 18 26 42;
-    --ink: 228 233 241;
-    --muted: 148 160 180;
-    --line: 40 52 74;
-    --accent: 61 220 151;
+    --paper: 22 20 18;
+    --card: 31 28 25;
+    --ink: 240 234 224;
+    --muted: 166 156 143;
+    --line: 58 52 46;
+    --accent: 214 98 52;
+    --on-accent: 251 246 238;
     color-scheme: dark;
   }
 }
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 5rem;
+  scroll-padding-top: 4.5rem;
 }
 
 body {
@@ -47,6 +49,16 @@ body {
     @apply underline decoration-line decoration-2 underline-offset-4 transition-colors hover:decoration-accent;
   }
 }
+
+/* Experience: older roles fold into one line; the marker turns when opened. */
+details > summary { list-style: none; cursor: pointer; }
+details > summary::-webkit-details-marker { display: none; }
+details[open] .fold-mark { transform: rotate(45deg); }
+
+/* Projects scroll sideways on phones. */
+.snap-row { scroll-snap-type: x mandatory; scrollbar-width: none; }
+.snap-row::-webkit-scrollbar { display: none; }
+.snap-row > * { scroll-snap-align: start; }
 
 @media (prefers-reduced-motion: reduce) {
   html {

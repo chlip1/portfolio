@@ -4,11 +4,19 @@ import { skillGroups } from "@/data";
 export default function SkillsSection() {
   return (
     <Section id="skills" title="Skills">
-      <dl className="divide-y divide-line">
+      <dl className="grid gap-7 sm:grid-cols-2">
         {skillGroups.map((group) => (
-          <div key={group.name} className="grid gap-1 py-4 first:pt-0 sm:grid-cols-[170px_1fr] sm:gap-6">
-            <dt className="font-semibold">{group.name}</dt>
-            <dd className="text-muted">{group.items.join(" · ")}</dd>
+          <div key={group.name}>
+            <dt className="font-extrabold tracking-tight">{group.name}</dt>
+            <dd className="mt-3">
+              <ul className="flex flex-wrap gap-2">
+                {group.items.map((item) => (
+                  <li key={item} className="rounded-full bg-card px-3 py-1 text-sm ring-1 ring-line">
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </dd>
           </div>
         ))}
       </dl>

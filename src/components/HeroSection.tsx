@@ -1,41 +1,45 @@
 import { FaGithub, FaLinkedin } from "react-icons/fa";
-import MigrationPanel from "@/components/MigrationPanel";
 
 export default function HeroSection() {
   return (
-    <section id="top" className="grid items-center gap-12 pb-20 pt-12 sm:pt-20 lg:grid-cols-[1.15fr_1fr] lg:gap-16 lg:pb-28">
+    <section id="top" className="grid min-h-[calc(100svh-4rem)] items-center gap-10 py-12 sm:py-20 lg:grid-cols-[1fr_auto]">
       <div>
-        <div className="flex items-center gap-4">
-          <img src="/avatar.jpg" alt="" width={56} height={56} className="h-14 w-14 rounded-full border border-line object-cover" />
-          <p className="text-muted">
-            Software Engineer II at <span className="text-ink">ADTRAN</span>
-            <br />
-            Gdańsk, Poland
-          </p>
-        </div>
-        <h1 className="mt-8 text-[clamp(3.2rem,9vw,6.4rem)] font-extrabold leading-[0.9] tracking-[-0.045em]">
-          Łukasz
+      <div className="flex items-center gap-3 sm:gap-4">
+        <img src="/avatar.jpg" alt="" width={56} height={56} className="h-12 w-12 rounded-full border border-line object-cover sm:h-14 sm:w-14 lg:hidden" />
+        <p className="leading-snug text-muted">
+          Software Engineer II at <span className="font-semibold text-ink">ADTRAN</span>
           <br />
-          Chlipała
-        </h1>
-        <p className="mt-8 max-w-xl text-lg leading-relaxed text-muted sm:text-xl">
-          I build <span className="font-semibold text-ink">serverless backends on AWS</span> and the TypeScript products on top of
-          them. Four years in production: telecom device management at ADTRAN, UK government services at Kainos, and{" "}
-          <span className="font-semibold text-ink">JoinBee</span>, a SaaS for schools and clubs, after hours.
+          Gdańsk, Poland
         </p>
-        <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-3">
-          <a href="mailto:lukasz@chlipala.dev" className="rounded-full bg-ink px-6 py-3 font-semibold text-paper transition-colors hover:bg-accent">
-            Email me
-          </a>
-          <a href="https://github.com/chlip1" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 font-semibold link-underline">
-            <FaGithub aria-hidden /> GitHub
-          </a>
-          <a href="https://www.linkedin.com/in/lchlipala" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 font-semibold link-underline">
-            <FaLinkedin aria-hidden /> LinkedIn
-          </a>
-        </div>
       </div>
-      <MigrationPanel />
+      <h1 className="mt-8 text-[clamp(3.6rem,15vw,9.5rem)] font-extrabold leading-[0.86] tracking-[-0.05em]">
+        Łukasz
+        <br />
+        Chlipała<span className="text-accent">.</span>
+      </h1>
+      <p className="mt-8 max-w-2xl text-lg leading-relaxed text-muted sm:text-2xl sm:leading-snug">
+        I build <span className="font-semibold text-ink">serverless backends on AWS</span> and the TypeScript products on top of them, four years in
+        production.
+      </p>
+      <div className="mt-10 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap sm:items-center sm:gap-6">
+        <a href="mailto:lukasz@chlipala.dev" className="col-span-2 rounded-full bg-ink px-7 py-3.5 text-center font-semibold text-paper transition-colors hover:bg-accent sm:col-span-1">
+          Email me
+        </a>
+        <a href="https://github.com/chlip1" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 rounded-full border border-line py-3 font-semibold sm:border-0 sm:py-0 sm:link-underline">
+          <FaGithub aria-hidden /> GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/lchlipala" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 rounded-full border border-line py-3 font-semibold sm:border-0 sm:py-0 sm:link-underline">
+          <FaLinkedin aria-hidden /> LinkedIn
+        </a>
+      </div>
+      </div>
+      <img
+        src="/avatar.jpg"
+        alt="Illustrated portrait of Łukasz Chlipała"
+        width={320}
+        height={320}
+        className="hidden h-80 w-80 rotate-2 rounded-[2rem] object-cover shadow-[10px_10px_0_rgb(var(--accent))] transition-transform duration-300 hover:-rotate-1 lg:block"
+      />
     </section>
   );
 }
