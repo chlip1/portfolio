@@ -1,10 +1,10 @@
 # Portfolio - Łukasz Chlipała
 
 ## 🚀 Live Demo
-[🔗 Visit Portfolio](https://www.chlipala.dev/)
+[🔗 Visit Portfolio](https://cv.chlipala.dev/)
 
 ## 📖 About the Project
-This is my personal portfolio website showcasing my skills, projects, and professional experience as a Full Stack Software Engineer. The site is built using **Next.js**, **Tailwind CSS**, and **TypeScript**, and it is deployed to **GitHub Pages**.
+This is my personal portfolio website showcasing my skills, projects, and professional experience as a Full Stack Software Engineer. The site is built using **Next.js**, **Tailwind CSS**, and **TypeScript**, and it is deployed to **AWS S3 + CloudFront** (cv.chlipala.dev) by GitHub Actions.
 
 ## 🛠️ Features
 - **Responsive Design**: Works seamlessly across desktops, tablets, and mobile devices.
@@ -27,4 +27,4 @@ This is my personal portfolio website showcasing my skills, projects, and profes
 - **Animations**: [AOS (Animate on Scroll)](https://michalsnik.github.io/aos/)
 - **Forms**: Fetch API for form submission with backend handling.
 - **Icons**: `react-icons` for scalable and reusable icons.
-- **Deployment**: GitHub Pages.
+- **Deployment**: AWS S3 + CloudFront via GitHub Actions (OIDC).

@@ -15,7 +15,7 @@ const display = Instrument_Serif({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://chlipala.dev"),
+  metadataBase: new URL("https://cv.chlipala.dev"),
   title: "Łukasz Chlipała · Software Engineer",
   description:
     "Software engineer in Gdańsk building serverless backends on AWS and full-stack TypeScript products. Software Engineer II at ADTRAN, building JoinBee.",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Łukasz Chlipała · Software Engineer",
     description: "Serverless backends on AWS and full-stack TypeScript products.",
-    url: "https://chlipala.dev",
+    url: "https://cv.chlipala.dev",
     type: "website",
     images: ["/avatar.jpg"],
   },
