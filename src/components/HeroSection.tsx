@@ -1,63 +1,64 @@
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 
-const stats = [
-  { value: "1.3M", label: "subscribers migrated" },
-  { value: "5×", label: "faster vehicle import" },
-  { value: "4 yrs", label: "in production" },
-];
-
 export default function HeroSection() {
   return (
-    <section id="top" className="pb-16 pt-14 sm:pb-24 sm:pt-24">
-      <div className="grid items-end gap-10 md:grid-cols-[1fr_auto]">
-        <div className="reveal">
-          <p className="section-label flex items-center gap-2">
-            <span className="relative flex h-2 w-2" aria-hidden>
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60 motion-reduce:hidden" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-accent" />
-            </span>
-            Software Engineer II at ADTRAN · Gdańsk
-          </p>
-          <h1 className="mt-6 font-display text-[clamp(3.5rem,11vw,7.5rem)] leading-[0.92] tracking-tight">
-            Łukasz
+    <section id="top" className="grid min-h-[calc(100svh-4rem)] items-center gap-10 py-12 text-center sm:py-20 lg:grid-cols-[1fr_auto] lg:text-left">
+      <div>
+        <div className="flex flex-col items-center gap-4 lg:flex-row">
+          <img
+            src="/avatar.jpg"
+            alt=""
+            width={96}
+            height={96}
+            className="h-24 w-24 rotate-2 rounded-3xl object-cover shadow-[5px_5px_0_rgb(var(--accent))] lg:hidden"
+          />
+          <p className="leading-snug text-muted">
+            Software Engineer II at <span className="font-semibold text-ink">ADTRAN</span>
             <br />
-            <span className="italic">Chlipała</span>
-            <span className="text-accent">.</span>
-          </h1>
-          <p className="mt-8 max-w-xl text-lg leading-relaxed text-muted">
-            I build <span className="text-ink">serverless backends on AWS</span> and the TypeScript products on top of
-            them. Four years in production: telecom device management at ADTRAN, UK government services
-            at Kainos, and <span className="text-ink">JoinBee</span>, a SaaS for schools and clubs, after hours.
+            Gdańsk, Poland
           </p>
-          <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm">
-            <a href="#contact" className="group rounded-full bg-ink px-5 py-2.5 text-paper transition-colors hover:bg-accent">
-              Get in touch <span className="inline-block transition-transform group-hover:translate-x-0.5">→</span>
-            </a>
-            <a href="https://github.com/chlip1" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 link-underline">
-              <FaGithub aria-hidden /> GitHub
-            </a>
-            <a href="https://www.linkedin.com/in/lchlipala" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 link-underline">
-              <FaLinkedin aria-hidden /> LinkedIn
-            </a>
-          </div>
         </div>
-        <img
-          src="/avatar.jpg"
-          alt="Illustrated portrait of Łukasz Chlipała"
-          width={240}
-          height={240}
-          className="reveal hidden h-60 w-60 rotate-2 rounded-2xl border border-line object-cover shadow-[6px_6px_0_rgb(var(--ink))] transition-transform duration-300 hover:-rotate-1 md:block"
-        />
+        <h1 className="mt-7 text-[clamp(3.6rem,15vw,9.5rem)] font-extrabold leading-[0.86] tracking-[-0.05em]">
+          Łukasz
+          <br />
+          Chlipała<span className="text-accent">.</span>
+        </h1>
+        <p className="mx-auto mt-7 max-w-2xl text-lg leading-relaxed text-muted sm:text-2xl sm:leading-snug lg:mx-0">
+          I build <span className="font-semibold text-ink">serverless backends on AWS</span> and the TypeScript products on top of them, four years in
+          production.
+        </p>
+        <div className="mx-auto mt-9 grid max-w-md grid-cols-2 gap-3 sm:flex sm:max-w-none sm:flex-wrap sm:items-center sm:justify-center sm:gap-6 lg:justify-start">
+          <a
+            href="mailto:lukasz@chlipala.dev"
+            className="col-span-2 rounded-full bg-ink px-7 py-3.5 text-center font-semibold text-paper transition-colors hover:bg-accent sm:col-span-1"
+          >
+            Email me
+          </a>
+          <a
+            href="https://github.com/chlip1"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center justify-center gap-2 rounded-full border border-line py-3 font-semibold sm:border-0 sm:py-0 sm:link-underline"
+          >
+            <FaGithub aria-hidden /> GitHub
+          </a>
+          <a
+            href="https://www.linkedin.com/in/lchlipala"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center justify-center gap-2 rounded-full border border-line py-3 font-semibold sm:border-0 sm:py-0 sm:link-underline"
+          >
+            <FaLinkedin aria-hidden /> LinkedIn
+          </a>
+        </div>
       </div>
-      <dl className="reveal mt-16 grid grid-cols-3 divide-x divide-line border-y border-line">
-        {stats.map((stat) => (
-          <div key={stat.label} className="px-3 py-5 first:pl-0 sm:px-6">
-            <dt className="sr-only">{stat.label}</dt>
-            <dd className="font-display text-3xl leading-none sm:text-5xl">{stat.value}</dd>
-            <dd className="mt-2 font-mono text-[10px] uppercase tracking-wider text-muted sm:text-xs">{stat.label}</dd>
-          </div>
-        ))}
-      </dl>
+      <img
+        src="/avatar.jpg"
+        alt="Illustrated portrait of Łukasz Chlipała"
+        width={320}
+        height={320}
+        className="hidden h-80 w-80 rotate-2 rounded-[2rem] object-cover shadow-[10px_10px_0_rgb(var(--accent))] transition-transform duration-300 hover:-rotate-1 lg:block"
+      />
     </section>
   );
 }

@@ -2,21 +2,16 @@ import React from "react";
 
 interface SectionProps {
   id: string;
-  index: string;
   title: string;
   children: React.ReactNode;
 }
 
-export default function Section({ id, index, title, children }: SectionProps) {
+// Title above the content on every screen; a side column clipped long titles like "Experience".
+export default function Section({ id, title, children }: SectionProps) {
   return (
-    <section id={id} className="grid gap-8 border-t border-line py-16 sm:py-24 md:grid-cols-[180px_1fr] md:gap-12">
-      <header className="reveal md:sticky md:top-24 md:self-start">
-        <p className="section-label">
-          <span className="text-accent">{index}</span> /
-        </p>
-        <h2 className="mt-2 font-display text-4xl leading-none sm:text-5xl">{title}</h2>
-      </header>
-      <div className="reveal">{children}</div>
+    <section id={id} className="py-14 sm:py-20">
+      <h2 className="text-[2.4rem] font-extrabold leading-none tracking-[-0.04em] sm:text-6xl">{title}</h2>
+      <div className="mt-8 min-w-0 sm:mt-10">{children}</div>
     </section>
   );
 }
