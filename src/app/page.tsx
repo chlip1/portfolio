@@ -15,9 +15,9 @@ export default function Home() {
       <MigrationPanel />
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <ExperienceSection />
+        <EducationSection />
         <ProjectsSection />
         <SkillsSection />
-        <EducationSection />
       </div>
       <ContactSection />
     </main>
