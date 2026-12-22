@@ -1,4 +1,4 @@
-"""Builds public/Łukasz_Chlipała_CV.pdf.
+"""Builds public/Lukasz_Chlipala_CV.pdf.
 
     python3 -m venv .venv && .venv/bin/pip install reportlab
     .venv/bin/python cv/build.py
@@ -15,7 +15,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import BaseDocTemplate, Flowable, Frame, FrameBreak, KeepTogether, PageTemplate, Paragraph, Spacer, Table, TableStyle
 
 ROOT = Path(__file__).parent
-OUT = ROOT.parent / "public" / "Łukasz_Chlipała_CV.pdf"
+OUT = ROOT.parent / "public" / "Lukasz_Chlipala_CV.pdf"
 
 for name, file in {
     "Sans": "Geist_wght_400.ttf",
@@ -104,7 +104,7 @@ sidebar = [
     Paragraph("lukasz.chlipala3@gmail.com", body),
     Paragraph("Gdańsk, Poland", body),
     Spacer(0, 4),
-    Paragraph('<link href="https://chlipala.dev">chlipala.dev</link>', body),
+    Paragraph('<link href="https://cv.chlipala.dev">cv.chlipala.dev</link>', body),
     Paragraph('<link href="https://www.linkedin.com/in/lchlipala">linkedin.com/in/lchlipala</link>', body),
     Paragraph('<link href="https://github.com/chlip1">github.com/chlip1</link>', body),
     side_section("Education"),
