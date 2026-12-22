@@ -44,7 +44,6 @@ export const projects: Project[] = [
     technologies: ["TypeScript", "Angular", "AWS", "MongoDB", "Stripe", "Tailwind CSS"],
     image: "/projects/creative-development.webp",
     links: [
-      { label: "creative-development.pl", href: "https://www.creative-development.pl" },
       { label: "Docs", href: "https://chlip1.github.io/CreativeDevelopment/en/" },
     ],
   },

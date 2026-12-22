@@ -211,7 +211,7 @@ main = [
     ),
     job(
         "Creative Development",
-        "Tech Lead, team of 4 · creative-development.pl",
+        "Tech Lead, team of 4",
         "",
         [
             "Booking and online payments (Stripe) for social services for the elderly; MVP presented to the "
