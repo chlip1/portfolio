@@ -20,7 +20,7 @@ export const projects: Project[] = [
       "One installable app for a personal day (tasks, habits, notes, events) and for groups of friends (shared expenses, balances, games). Each person's journal is private to them, and each group is visible only to its members.",
     technologies: ["TypeScript", "React", "AWS Lambda", "DynamoDB", "Cognito", "CloudFront", "OpenTofu", "PWA"],
     image: "/projects/orbit.jpg",
-    links: [],
+    links: [{ label: "GitHub", href: "https://github.com/chlip1/orbit" }],
   },
   {
     title: "Sentinel",
@@ -29,7 +29,7 @@ export const projects: Project[] = [
       "Talk to it, and it plans the work and hands it to specialised coding agents running in isolated worktrees, while you watch their progress live. Speech recognition and synthesis run on the device, and risky actions such as deployments wait for approval with Touch ID or Face ID. Works as a desktop app and on the phone.",
     technologies: ["TypeScript", "Node.js", "Electron", "Three.js", "WebAuthn", "Python"],
     image: "/projects/sentinel.webp",
-    links: [],
+    links: [{ label: "GitHub", href: "https://github.com/chlip1/sentinel" }],
   },
   {
     title: "Creative Development",
