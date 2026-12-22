@@ -22,7 +22,7 @@ export default function Navbar() {
             </li>
           ))}
         </ul>
-        <a href="/Łukasz_Chlipała_CV.pdf" download className="rounded-full border-2 border-ink px-4 py-1.5 text-sm font-semibold transition-colors hover:bg-ink hover:text-paper">
+        <a href="/Lukasz_Chlipala_CV.pdf" download className="rounded-full border-2 border-ink px-4 py-1.5 text-sm font-semibold transition-colors hover:bg-ink hover:text-paper">
           Download PDF
         </a>
       </nav>
