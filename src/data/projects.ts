@@ -14,6 +14,23 @@ export const projects: Project[] = [
     ],
   },
   {
+    title: "Orbit",
+    tagline: "Private journal and shared expenses for friends",
+    description:
+      "One installable app for a personal day (tasks, habits, notes, events) and for groups of friends (shared expenses, balances, games). Each person's journal is private to them, and each group is visible only to its members.",
+    technologies: ["TypeScript", "React", "AWS Lambda", "DynamoDB", "Cognito", "CloudFront", "OpenTofu", "PWA"],
+    links: [],
+  },
+  {
+    title: "Sentinel",
+    tagline: "Local voice assistant that runs a team of AI agents",
+    description:
+      "Talk to it, and it plans the work and hands it to specialised coding agents running in isolated worktrees, while you watch their progress live. Speech recognition and synthesis run on the device, and risky actions such as deployments wait for approval with Touch ID or Face ID. Works as a desktop app and on the phone.",
+    technologies: ["TypeScript", "Node.js", "Electron", "Three.js", "WebAuthn", "Python"],
+    image: "/projects/sentinel.webp",
+    links: [],
+  },
+  {
     title: "Creative Development",
     tagline: "Booking and payments for a social enterprise",
     description:
