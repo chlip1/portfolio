@@ -19,6 +19,7 @@ export const projects: Project[] = [
     description:
       "One installable app for a personal day (tasks, habits, notes, events) and for groups of friends (shared expenses, balances, games). Each person's journal is private to them, and each group is visible only to its members.",
     technologies: ["TypeScript", "React", "AWS Lambda", "DynamoDB", "Cognito", "CloudFront", "OpenTofu", "PWA"],
+    image: "/projects/orbit.jpg",
     links: [],
   },
   {
