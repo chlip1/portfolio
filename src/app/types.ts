@@ -26,7 +26,12 @@ export interface Project {
   tagline: string;
   description: string;
   technologies: string[];
+  /** Exactly 16:10, so the card never crops it. */
   image?: string;
+  /** Exactly 1:1, shown below 640px where a desktop window would be too small to read. */
+  phoneImage?: string;
+  /** Full-width card with a larger screenshot. */
+  featured?: boolean;
   links: ProjectLink[];
 }
 

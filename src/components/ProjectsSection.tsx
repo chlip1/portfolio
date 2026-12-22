@@ -6,20 +6,25 @@ export default function ProjectsSection() {
     <Section id="projects" title="Projects">
       <ul className="grid gap-6 sm:grid-cols-2">
         {projects.map((project, index) => {
-          const featured = index === 0;
+          const { featured, phoneImage } = project;
           return (
             <li
               key={project.title}
-              className={`group flex flex-col overflow-hidden rounded-3xl bg-card ring-1 ring-line ${featured ? "sm:col-span-2 lg:flex-row" : ""}`}
+              className={`flex flex-col overflow-hidden rounded-3xl bg-card ring-1 ring-line ${featured ? "sm:col-span-2 lg:flex-row" : ""}`}
             >
               {project.image && (
-                <div className={`aspect-[16/10] overflow-hidden bg-line ${featured ? "lg:aspect-auto lg:w-3/5" : ""}`}>
-                  <img
-                    src={project.image}
-                    alt={`${project.title} screenshot`}
-                    loading={featured ? "eager" : "lazy"}
-                    className="h-full w-full object-cover object-left-top transition-transform duration-500 group-hover:scale-[1.03]"
-                  />
+                <div className={`flex items-center bg-line/40 p-3 sm:p-4 ${featured ? "lg:w-3/5 lg:shrink-0 lg:p-6" : ""}`}>
+                  <picture className="w-full">
+                    {phoneImage && <source media="(max-width: 639px)" srcSet={phoneImage} width={1000} height={1000} />}
+                    <img
+                      src={project.image}
+                      alt={`${project.title} screenshot`}
+                      width={1600}
+                      height={1000}
+                      loading={index === 0 ? "eager" : "lazy"}
+                      className="h-auto w-full rounded-xl ring-1 ring-line"
+                    />
+                  </picture>
                 </div>
               )}
               <div className={`flex flex-1 flex-col p-6 ${featured ? "lg:p-9" : ""}`}>
