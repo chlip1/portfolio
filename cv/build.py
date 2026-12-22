@@ -187,8 +187,26 @@ main = [
         "joinbee.pl",
         "2025 – now",
         [
-            "Schedule, attendance, payments and public pages for schools, academies and clubs. "
-            "TypeScript on AWS Lambda, API Gateway, DynamoDB and Cognito with CDK; React PWA and Next.js.",
+            "Schedule, attendance, payments and public pages for schools and clubs. "
+            "TypeScript on AWS Lambda, DynamoDB and Cognito with CDK; React PWA, Next.js.",
+        ],
+    ),
+    job(
+        "Orbit",
+        "Private journal and shared expenses for friends",
+        "2026 – now",
+        [
+            "A private day journal and expense groups with balances in one installable app. "
+            "TypeScript on AWS Lambda, DynamoDB and Cognito with OpenTofu; React PWA.",
+        ],
+    ),
+    job(
+        "Sentinel",
+        "Local voice assistant for AI agents",
+        "2026 – now",
+        [
+            "Voice-driven orchestration of AI coding agents, with on-device speech recognition and deployments "
+            "approved by Touch ID. TypeScript, Node.js, Electron.",
         ],
     ),
     job(
@@ -196,17 +214,8 @@ main = [
         "Tech Lead, team of 4 · creative-development.pl",
         "",
         [
-            "Booking and online payments (Stripe) for social services aimed at the elderly. MVP presented to the "
-            "Mayor of Zalewo Municipality. Angular, Node.js, AWS.",
-        ],
-    ),
-    job(
-        "Team matching platform",
-        "Tech Lead · with SWPS University",
-        "",
-        [
-            "Team matching software with a custom personality test, multimedia Likert test and online speed dating "
-            "module. React, Node.js, OpenAI API.",
+            "Booking and online payments (Stripe) for social services for the elderly; MVP presented to the "
+            "Mayor of Zalewo. Angular, Node.js, AWS.",
         ],
     ),
 ]
